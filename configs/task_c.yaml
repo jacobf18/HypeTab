@@ -1,0 +1,14 @@
+output_dir: data/synthetic
+random_seed: 42
+
+dgp_grid:
+  n_causal_features: [3, 5, 8]
+  n_spurious_features: [1, 2]
+  n_noise_features: [5, 10]
+  spurious_correlation: [0.5, 0.7, 0.9]
+  n_samples_train: [200, 500]
+  n_samples_test: 300
+  noise_level: [0.1, 0.3]
+
+n_instances_per_config: 5
+log_path: data/synthetic/generation_log.txt

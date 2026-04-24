@@ -1,0 +1,11 @@
+output_dir: data/openml
+manifest_path: data/openml/manifest.csv
+min_samples: 100
+max_samples: 10000
+min_features: 4
+max_features: 200
+max_missing_fraction: 0.5
+task_types: [binary, multiclass]
+target_n_datasets: 500
+random_seed: 42
+openml_suite_ids: [99, 269, 337]

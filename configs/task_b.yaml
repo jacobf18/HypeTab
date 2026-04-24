@@ -1,0 +1,14 @@
+manifest_path: data/openml/manifest.csv
+parquet_dir: data/openml
+output_hdf5: data/representations/representations.h5
+layers_to_extract: [6, 8, 10, 11]
+primary_layer: 11
+max_support_rows: 512
+batch_size: 64
+device: cuda
+random_seed: 42
+probe_n_datasets: 50
+max_datasets: 100
+n_estimators: 1
+results_path: results/task_b_probe_accuracies.csv
+log_path: data/representations/extraction_log.txt

@@ -1,0 +1,12 @@
+top_activations_dir: results/task_d/top_activations
+output_dir: results/task_e
+manifest_path: data/openml/manifest.csv
+parquet_dir: data/openml
+
+n_top_rows: 20
+n_random_rows: 20
+min_zscore_clean: 1.5
+dead_neuron_max_freq: 1.0e-4
+
+top_feature_dominance_threshold: 0.12
+random_seed: 42

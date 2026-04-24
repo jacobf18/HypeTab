@@ -1,0 +1,11 @@
+synthetic_dir: data/synthetic
+sae_checkpoint: models/sae/best.pt
+normalization_path: models/sae/corpus_normalization.json
+neuron_hypotheses_path: results/task_e/neuron_hypotheses.csv
+output_dir: results/task_f
+representations_layer: 11
+lasso_alphas: [0.001, 0.01, 0.1]
+lasso_cv_folds: 5
+n_instances_to_run: 200
+min_feature_votes: 2
+device: cuda
